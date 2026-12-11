@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy – AlienMath Mac Executor</title>
+<meta name="description" content="How AlienMath Mac Executor accesses, uses, stores and shares Google user data.">
+<style>
+:root{color-scheme:light dark;--bg:#eef2f1;--ink:#17211f;--soft:#4c5a57;--line:#c6d0cd;--paper:#fdfefd;--link:#0a5a70}
+@media (prefers-color-scheme:dark){:root{--bg:#131a1a;--ink:#e6edeb;--soft:#a3b1ae;--line:#34413f;--paper:#1c2625;--link:#7cc7dc}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding-top:18px;padding-bottom:18px}
+header .name{font-weight:600;margin-right:auto;text-decoration:none;color:var(--ink)}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+main{padding:48px 0 64px}
+h1{font-size:clamp(2rem,5vw,2.9rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+h2{font-size:1.3rem;line-height:1.3;margin:44px 0 10px}
+p,ul,ol{margin:0 0 14px;max-width:66ch}
+li{margin-bottom:6px}
+.lede{font-size:1.2rem;line-height:1.5}
+.soft{color:var(--soft)}
+.top{display:grid;gap:40px}
+@media (min-width:820px){.top{grid-template-columns:1fr 320px;gap:64px;align-items:start}}
+.receipt{background:var(--paper);border:1px solid var(--line);padding:24px 22px 20px;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:0}
+.receipt figcaption{border-bottom:1px dashed var(--soft);padding-bottom:12px;margin-bottom:12px}
+.receipt dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:5px 16px}
+.receipt dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.receipt p{border-top:1px dashed var(--soft);margin:12px 0 0;padding-top:12px;color:var(--soft)}
+.tbl{overflow-x:auto;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.95rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:12px 20px 12px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+code{font:.9em ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+@media (max-width:699px){table{min-width:0}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}td{display:block;border:0;padding:3px 0}td:first-child{font-weight:600}td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--soft)}}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;padding-top:20px;padding-bottom:36px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="name" href="index.html">AlienMath Mac Executor</a>
+<nav aria-label="Pages" style="display:flex;gap:24px"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Privacy policy</h1>
+<p class="soft">AlienMath Mac Executor. Last updated 11 December 2026.</p>
+<p class="lede">The app runs on your own Mac and talks only to Google. It has no server, and nobody else receives your Google data from it.</p>
+
+<h2>Who is responsible</h2>
+<p>Moncef Benboubakeur runs this app. Contact: <a href="mailto:monceftab@gmail.com">monceftab@gmail.com</a>. In this policy, “you” means the person who signs in to the app with a Google account.</p>
+
+<h2>What Google data the app uses</h2>
+<p>The app asks for one Google permission, <code>https://www.googleapis.com/auth/drive.file</code>. It covers only the files and folders you pick for the app or that the app creates.</p>
+<div class="tbl"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">Why the app needs it</th><th scope="col">Where it is kept</th></tr></thead>
+<tbody>
+<tr><td>Your sign-in permission from Google</td><td data-l="Why">To reach the files you picked without asking you to sign in every time</td><td data-l="Kept">In the macOS Keychain on your Mac. Short-lived access codes stay in memory only.</td></tr>
+<tr><td>The list of files the app can see</td><td data-l="Why">During setup, to make sure it has access only to the files it needs</td><td data-l="Kept">Not kept</td></tr>
+<tr><td>Details of the files you picked: type, folder, whether they are shared or in the bin, and whether the app can edit them</td><td data-l="Why">To stop if a file is no longer private or has moved</td><td data-l="Kept">Not kept</td></tr>
+<tr><td>The text of the document you picked</td><td data-l="Why">To find the job and check whether a receipt is already there</td><td data-l="Kept">Not kept, apart from the receipt the app wrote itself</td></tr>
+</tbody></table></div>
+<p>The app does not ask for your name, email address, contacts, calendar or any other part of your Google account.</p>
+
+<h2>What the app writes</h2>
+<p>It adds one receipt line to the document you picked. The receipt contains the job’s name, the names and checksums of two files on the Mac, the app version, the type of computer system, and the date and time. The app keeps a copy of this line in a folder on your Mac that only your Mac account can open.</p>
+
+<h2>Who receives your data</h2>
+<p>Only Google, because your document is stored there. The app does not sell your data, show ads, use analytics, or use your data to train AI models.</p>
+<p>If you connect another tool to your Google Drive, such as an AI assistant, that tool may be able to read the same document. It does so through the access you gave it and under its own privacy policy. This app sends it nothing.</p>
+
+<h2>Google’s Limited Use rules</h2>
+<p>AlienMath Mac Executor’s use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>How your data is protected</h2>
+<p>All traffic between the app and Google is encrypted. The sign-in permission is stored only in the macOS Keychain, never in a plain file.</p>
+
+<h2>How to stop access and delete your data</h2>
+<p>The sign-in permission and the receipt copy stay on your Mac until you remove them. You can do this at any time:</p>
+<ul>
+<li>To stop the app’s access, open <a href="https://myaccount.google.com/connections">your Google Account connections</a> and remove AlienMath Mac Executor.</li>
+<li>To delete the saved sign-in, remove the item <code>com.alienmath.executor.e1</code> in the Keychain Access app.</li>
+<li>To delete the receipt copy, remove the folder <code>.alienmath-executor-e1</code> from your home folder.</li>
+<li>To delete the receipt itself, edit the Google Doc. It is your document.</li>
+</ul>
+<p>For help with any of this, write to <a href="mailto:monceftab@gmail.com">monceftab@gmail.com</a>.</p>
+
+<h2>This website</h2>
+<p>These pages set no cookies and use no analytics. The company that hosts them may keep ordinary visit logs, such as IP addresses.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app starts using Google data in a new way, this page will say so first, and the date at the top will change.</p>
+</div></main>
+<footer><div class="wrap"><span>Moncef Benboubakeur</span><a href="mailto:monceftab@gmail.com">monceftab@gmail.com</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></div></footer>
+</body>
+</html>
